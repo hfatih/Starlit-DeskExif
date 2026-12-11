@@ -1,0 +1,8 @@
+/.dotnet-home/
+/.vendor/
+/.runtime-nuget/
+/dist/
+/tools/
+**/bin/
+**/obj/
+*.user
